@@ -12,6 +12,7 @@ longevity-skills/
 ├── AGENTS.md                 # this file — shared agent context
 ├── CLAUDE.md                 # Claude Code entrypoint (@AGENTS.md)
 ├── LICENSE                   # AGPL-3.0
+├── .claude-plugin/plugin.json # Claude Code plugin manifest; "skills": ["./"] loads every skill folder at the root
 └── <skill-name>/
     ├── SKILL.md              # required: YAML frontmatter + instructions
     ├── scripts/              # optional helpers the skill may run

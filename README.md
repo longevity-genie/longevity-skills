@@ -87,6 +87,16 @@ mkdir -p .agents/skills && cp -R aging-news-digest .agents/skills/aging-news-dig
 
 Then invoke with `/aging-news-digest` or by describing the task. In Cursor and Claude Code, skills are discovered at session start — restart or open a new chat if a freshly copied skill does not appear.
 
+### As a Claude Code plugin
+
+The repository is also a Claude Code plugin (`.claude-plugin/plugin.json`), which loads every skill folder at its root. From a clone:
+
+```bash
+claude --plugin-dir /path/to/longevity-skills
+```
+
+Skills then appear as `/longevity-skills:<skill-name>`.
+
 ## Skills
 
 - [`aging-news-digest/`](aging-news-digest/SKILL.md) — compiles a comprehensive aging/longevity/geroscience news digest (business, conferences, research preprints & peer-reviewed papers, AI foundation models, grant opportunities) into a HEALES-style PDF and an interactive HTML dashboard. Works standalone or as a recurring scheduled task.

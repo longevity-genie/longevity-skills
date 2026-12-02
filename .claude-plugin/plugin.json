@@ -1,0 +1,11 @@
+{
+  "name": "longevity-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for longevity research and advocacy: an aging news digest, and a checklist for re-analysing public omics datasets.",
+  "author": { "name": "Longevity Genie" },
+  "homepage": "https://github.com/longevity-genie/longevity-skills",
+  "repository": "https://github.com/longevity-genie/longevity-skills",
+  "license": "AGPL-3.0",
+  "keywords": ["longevity", "aging", "omics", "research"],
+  "skills": ["./"]
+}
